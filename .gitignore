@@ -1,2 +1,4 @@
 .uv-cache/
-
+__pycache__/
+.venv/
+.env
